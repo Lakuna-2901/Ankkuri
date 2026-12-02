@@ -4,6 +4,7 @@ description: ${project.description}
 authors:     [RoyCurtis]
 website:     https://github.com/RoyCurtis/Ankkuri
 main:        roycurtis.ankkuri.Ankkuri
+api-version: '1.21'
 
 commands:
   ankkuri:

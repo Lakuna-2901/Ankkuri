@@ -60,7 +60,7 @@ public class Listener implements org.bukkit.event.Listener
     @EventHandler
     public void onBoatEnter(VehicleEnterEvent event)
     {
-        if (event.getVehicle().getType() != EntityType.BOAT)
+        if (event.getVehicle().getType() != EntityType.BOAT && event.getVehicle().getType() != EntityType.CHEST_BOAT)
             return;
 
         Entity   rider     = event.getEntered();
@@ -104,7 +104,7 @@ public class Listener implements org.bukkit.event.Listener
     @EventHandler
     public void onBoatMove(VehicleMoveEvent event)
     {
-        if (event.getVehicle().getType() != EntityType.BOAT)
+        if (event.getVehicle().getType() != EntityType.BOAT && event.getVehicle().getType() != EntityType.CHEST_BOAT)
             return;
 
         // Do nothing if neither of these are enabled
