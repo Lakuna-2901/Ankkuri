@@ -65,3 +65,16 @@ For instructions and screenshots on how to. . .
 [2]: https://docs.google.com/document/d/1TTDXG7IZ9M0D2-rzbILAWg1CKjynHK8fNGxbf3W4wBk/view
 [3]: http://vanderprot.gamealition.com/img/f931b.mp4
 [4]: https://github.com/RoyCurtis/Ankkuri/blob/master/src/main/resources/config.yml
+
+---
+
+## Revival port — Paper 1.21.1
+
+This repository is an unofficial revival fork of [RoyCurtis/Ankkuri](https://github.com/RoyCurtis/Ankkuri). The original project is no longer maintained for current servers, so it has been ported to **Paper 1.21.1** (Java 21). All credit for the original plugin goes to its original author(s). The original license and copyright notices are preserved unchanged — see `LICENSE.md` in this repository (license: MIT).
+
+Current port version: **0.0.2-lakuna.2** — see [CHANGELOG.md](CHANGELOG.md) for the port's change history.
+
+What changed in the port:
+- Paper API 1.21.1 / Java 21 port; legacy material names modernised; getWoodType -> getBoatType with the new wood types covered.
+- Chest boats are covered as well as regular boats.
+- 0.0.2-lakuna.2: ice detection unified through isIcyBlock() so BLUE_ICE and FROSTED_ICE behave consistently; the chest-boat auto-break behaviour is documented in config.yml and the README.
