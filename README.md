@@ -27,6 +27,7 @@ If configured, Ankkuri can also:
 grounded, they can be auto-ejected if they don't have the right bypass permissions.
 * **Auto-destroy grounded boats** - Any boat, regardless of passengers inside, can be popped off
 into an item drop when grounded.
+  Note: for chest boats, only a plain boat item is dropped; the items stored in the chest are lost.
 
 # Configuration
 

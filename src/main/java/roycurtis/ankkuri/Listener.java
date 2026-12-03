@@ -158,7 +158,7 @@ public class Listener implements org.bukkit.event.Listener
                 continue;
 
             // Bypass if boat on ice and player has the right permission
-            if (blockType == Material.ICE || blockType == Material.PACKED_ICE)
+            if ( Utility.isIcyBlock(blockType) )
             if ( entity.hasPermission(PERM_BYPASS_RIDEONICE) )
                 continue;
 

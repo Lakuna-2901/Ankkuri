@@ -11,5 +11,7 @@ autoEjectFromGroundedBoats: false
 
 # If enabled, boats that run aground are automatically destroyed. This may slow down server
 # performance. (default: false)
+# CAUTION: When a chest boat is destroyed this way, only a plain boat item is dropped;
+# the items stored in the chest are lost.
 autoDestroyGroundedBoats: false
 
